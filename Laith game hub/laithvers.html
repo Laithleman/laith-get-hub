@@ -1,0 +1,39 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>laith Game hub</title>
+    <link rel="stylesheet" href="laithvers.css">
+</head>
+<body>
+    <img src="imgs/logomini.png" alt="Laithverse Logo" class="logo-fixed">
+
+    <div id="splash">
+        <img src="imgs/logo.png" alt="logo">
+        <h1>" Where Fun Begins 🌟"</h1>
+    </div>
+
+    <div id="main-menu" class="hidden">
+        <h2>🎮 chose a game</h2>
+    
+        <div class="games-container">
+
+            <!-- Xo game card -->
+             <div class="game-card" onclick="openGame('X_O/X_O.html')">
+                <img src="imgs/X.O.jpg" alt="xo game">
+                  <p>XO Game</p>
+             </div>
+
+            <!-- RPS game card -->
+             <div class="game-card" onclick="openGame('RPS/RPS.html')">
+                <img src="imgs/RPS.jpg" alt="xo game">
+                  <p>Rock Paper Scissors</p>
+             </div>
+
+        </div>
+    </div>
+    <script src="laithvers.js"></script>
+</body>
+</html>
+

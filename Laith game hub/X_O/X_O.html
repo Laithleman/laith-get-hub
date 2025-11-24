@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="X_O.css">
+    <script src="X_O.js" defer></script>
+    <title>Document</title>
+</head>
+<body>
+
+    <div class="mode-select" id="mode-select"> 
+        <h2>choose the type of game </h2>
+        <button onclick="chooseMode('friend')">play with your friend</button>
+        <button onclick="chooseMode('computer')">play againt the computer</button>
+    </div>
+    <div class="board" id="board">
+    <div class="cell" id="item1" onclick="board(this.id)"></div>
+    <div class="cell" id="item2" onclick="board(this.id)"></div>
+    <div class="cell" id="item3" onclick="board(this.id)"></div>
+
+    <div class="cell" id="item4" onclick="board(this.id)"></div>
+    <div class="cell" id="item5" onclick="board(this.id)"></div>
+    <div class="cell" id="item6" onclick="board(this.id)"></div>
+
+    <div class="cell" id="item7" onclick="board(this.id)"></div>
+    <div class="cell" id="item8" onclick="board(this.id)"></div>
+    <div class="cell" id="item9" onclick="board(this.id)"></div>
+</div>
+<div class="winning-message" id="winning-message">
+    <div class="message-text" id="message-text"></div>
+    <button id="restartButton" onclick="restartGame()">Restart</button>
+</div>
+
+</div>
+</body>
+</html>

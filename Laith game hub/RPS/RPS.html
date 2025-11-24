@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="RPS.css">
+    <title>RPS</title>
+</head>
+<body>
+
+<header>
+    <h1>Rock Paper Scissors</h1>
+</header>
+
+
+<div class="score-board">
+<div id="user-label" class="badge">user</div>
+<div id="computer-label" class="badge">comp</div>
+<span id="user-score">0</span>:<span id="computer-score">0</span>
+</div>
+
+<div class="result">
+<p>paper covers rock. you win!</p>
+</div> 
+
+<div class="choices">
+
+<div class="choice" id="r">
+    <img src="RPS_image/Rock.-removebg-preview.png" alt="rock">
+</div>
+<div class="choice" id="p">
+    <img src="RPS_image/Paper-removebg-preview.png" alt="paper">
+</div>
+<div class="choice" id="s">
+      <img src="RPS_image/Scisser-removebg-preview.png" alt="scisser">
+</div>
+
+</div>
+    
+<p id="action-message">Make Your move</p>
+
+<div id="overly" class="overly" style="display: none;">
+<div class="popup">
+<h2 id="winner-message">You Win</h2>
+<button id="restart-button">Restart</button>
+</div>
+</div>
+<script src="RPS.js"></script>
+
+</body>
+</html>
